@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "193968125199",
+    "project_id": "first-chat-app-7184f",
+    "storage_bucket": "first-chat-app-7184f.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:193968125199:android:c3f4af7ea8f91a53f93a7a",
+        "android_client_info": {
+          "package_name": "com.example.firebase_chat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDRLEpC67IFqvcpHdLG_FKsetHeaAiYOp0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
